@@ -7,7 +7,7 @@ import logging
 from dotenv import load_dotenv
 from pyrogram import Client, filters
 from pyrogram.types import InlineKeyboardMarkup, InlineKeyboardButton
-from mega import Mega
+from mega import mega
 
 
 load_dotenv()
